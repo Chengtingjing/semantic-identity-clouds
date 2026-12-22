@@ -1,0 +1,43 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Datasets, caches, checkpoints, and per-user prediction vectors (never commit)
+data/
+assets/
+results/
+checkpoints/
+ckpt/
+cache/
+program/cache/
+third_party/RPG/cache/
+third_party/RPG/ckpt/
+third_party/RPG/results/
+third_party/TIGER/data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.sent_emb
+*.zip
+*.tar.gz
+
+# Generated figure previews & logs
+tables_and_figures/output/
+logs/
+*.log
+*.tmp
+*.partial
+
+# Environment secrets & OS metadata
+.env
+.env.*
+.DS_Store
+Thumbs.db

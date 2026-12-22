@@ -1,0 +1,27 @@
+{
+  "dataset": "lastfm2",
+  "protocol": "global_time_80_10_10",
+  "fraction": 1.0,
+  "train_catalog": 11011,
+  "original_train_catalog": 11011,
+  "selection": "fixed master-seed hash of training catalog IDs; no test selection",
+  "sequence_sha256": "85e6cbbd0e5e51123207713f314064d83ebc50267505e68b3ff8610a54a9bfbb",
+  "catalog_sha256": "05f3096dc39f989396892e7735cde9faf679cc3052491624c97af740ae5ba0a3",
+  "retained_id_hash": "e25590a97c42f6540d2d3e65a0ad60d22b9f8cd94a25636386f705cfbfad5b41",
+  "event_retention": {
+    "train": {
+      "before": 55415,
+      "after": 55415
+    },
+    "val": {
+      "before": 4125,
+      "after": 4125
+    },
+    "test": {
+      "before": 3459,
+      "after": 3459
+    }
+  },
+  "task": "artist tag-event next-item; not listening chronology",
+  "interpretation": "each catalog scale is a separately trained task; metric values across scales are not index-only causal effects"
+}

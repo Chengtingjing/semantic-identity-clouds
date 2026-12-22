@@ -1,0 +1,5 @@
+numpy==2.3.5
+scipy==1.15.2
+scikit-learn==1.7.1
+transformers==4.56.1
+pydantic==2.13.5

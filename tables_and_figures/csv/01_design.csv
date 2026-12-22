@@ -1,0 +1,8 @@
+﻿Property,Original replay,Strict comparison
+Training seeds,2024–2026,2024
+Cap M,2,"1, 2, 4, 8"
+Transition edit,Last digit,Last digit
+Local / global edit,Last two digits,Last digit
+Local choice,Equal votes,Shuffled tokens
+Matched size,Nominal slots,Distinct codes
+Alias conflicts,Recorded,Rejected

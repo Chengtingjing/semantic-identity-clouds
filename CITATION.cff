@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Semantic Identity Clouds or the Cloud-Claim Protocol in your research, please cite our KDD 2027 paper."
+title: "Semantic Identity Clouds: Auditing Multi-Coordinate Semantic IDs in Learned Retrieval Indexes"
+license: MIT
+authors:
+  - family-names: "Yuan"
+    given-names: "Hengyi"
+  - family-names: "Cheng"
+    given-names: "Zesheng"
+  - family-names: "Yuan"
+    given-names: "Hongyu"
+preferred-citation:
+  type: conference-paper
+  title: "Semantic Identity Clouds: Auditing Multi-Coordinate Semantic IDs in Learned Retrieval Indexes"
+  authors:
+    - family-names: "Yuan"
+      given-names: "Hengyi"
+    - family-names: "Cheng"
+      given-names: "Zesheng"
+    - family-names: "Yuan"
+      given-names: "Hongyu"
+  collection-title: "Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD '27)"
+  year: 2027

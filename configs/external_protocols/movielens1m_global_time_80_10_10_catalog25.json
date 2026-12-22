@@ -1,0 +1,27 @@
+{
+  "dataset": "movielens1m",
+  "protocol": "global_time_80_10_10",
+  "fraction": 0.25,
+  "train_catalog": 867,
+  "original_train_catalog": 3468,
+  "selection": "fixed master-seed hash of training catalog IDs; no test selection",
+  "sequence_sha256": "63cee451b9c1ca18e72ab56bb5b3a79c2ee94193d0d528cc90ef72b746690d0b",
+  "catalog_sha256": "e9282e47de306f149c7f2d605bef688bbd20db3575f5a64faa00cdb429b130d8",
+  "retained_id_hash": "d99808372175384e918fb38b0632a1f7cc2f530c55c1f3306794c3f5a1a589e5",
+  "event_retention": {
+    "train": {
+      "before": 460203,
+      "after": 116809
+    },
+    "val": {
+      "before": 13405,
+      "after": 3313
+    },
+    "test": {
+      "before": 42932,
+      "after": 10539
+    }
+  },
+  "task": "positive movie rating next-item",
+  "interpretation": "each catalog scale is a separately trained task; metric values across scales are not index-only causal effects"
+}

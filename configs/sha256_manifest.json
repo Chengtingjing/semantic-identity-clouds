@@ -1,0 +1,41 @@
+{
+  "description": "SHA-256 prefixes binding official text-embedding-3-large semantic-ID caches and 150-epoch RPG checkpoints (Paper Appendix Table 11).",
+  "rng_streams": {
+    "e01_user_cluster_bootstrap": "20261001 + 2*j",
+    "e01_secondary_stream": "20261002 + 2*j"
+  },
+  "categories": {
+    "Beauty": {
+      "sid_cache_sha256_prefix": "5fa8f3bc",
+      "checkpoints_sha256_prefix": {
+        "seed_2024": "b6c92137",
+        "seed_2025": "3144b24b",
+        "seed_2026": "2e72035a"
+      }
+    },
+    "Toys_and_Games": {
+      "sid_cache_sha256_prefix": "604fd277",
+      "checkpoints_sha256_prefix": {
+        "seed_2024": "aa3c09ba",
+        "seed_2025": "bf81675e",
+        "seed_2026": "ae68ef67"
+      }
+    },
+    "Sports_and_Outdoors": {
+      "sid_cache_sha256_prefix": "b7a58606",
+      "checkpoints_sha256_prefix": {
+        "seed_2024": "d1f7cf61",
+        "seed_2025": "4d88816f",
+        "seed_2026": "3cee8c54"
+      }
+    },
+    "CDs_and_Vinyl": {
+      "sid_cache_sha256_prefix": "e06ce8e9",
+      "checkpoints_sha256_prefix": {
+        "seed_2024": "0a941700",
+        "seed_2025": "6165ed8f",
+        "seed_2026": "c0724785"
+      }
+    }
+  }
+}
